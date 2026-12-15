@@ -6,7 +6,7 @@ An AI-powered web application that analyzes audio files and predicts whether the
 
 [Deepfake Audio Detection – Try the Application](https://deepfake-audio-detection-nc6s.onrender.com/about)
 
-💻 **GitHub Repository**
+## 💻 **GitHub Repository**
 
 [Poojabalaganur363/deepfake-audio-detection](https://github.com/Poojabalaganur363/deepfake-audio-detection)
 ---
