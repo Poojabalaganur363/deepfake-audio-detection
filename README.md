@@ -4,8 +4,7 @@ An AI-powered web application that analyzes audio files and predicts whether the
 
 🌐 **Live Demo:** [Deepfake Audio Detection – Try the Application](https://deepfake-audio-detection-nc6s.onrender.com/about)
 
-💻 **GitHub Repository:** [Harshakb48/deepfake-audio-detection](https://github.com/Harshakb48/deepfake-audio-detection)
-
+💻 **GitHub Repository:** [Poojabalaganur363/deepfake-audio-detection](https://github.com/Poojabalaganur363/deepfake-audio-detection)
 ---
 
 ## 📌 Project Overview
@@ -81,7 +80,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Harshakb48/deepfake-audio-detection.git
+git clone https://github.com/Poojabalaganur363/deepfake-audio-detection.git
 ```
 
 ### 2. Navigate to the Project Folder
@@ -154,10 +153,10 @@ https://deepfake-audio-detection-nc6s.onrender.com/about
 
 ## 👨‍💻 Developer
 
-**Harshavardhana K B**
+**Pooja Balaganur**
 
-- GitHub: [Harshakb48](https://github.com/Harshakb48)
-- Project Repository: [Deepfake Audio Detection](https://github.com/Harshakb48/deepfake-audio-detection)
+- GitHub: [Poojabalaganur363](https://github.com/Poojabalaganur363)
+- Project Repository: [Deepfake Audio Detection](https://github.com/Poojabalaganur363/deepfake-audio-detection)
 
 ---
 
