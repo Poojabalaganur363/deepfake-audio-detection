@@ -2,9 +2,11 @@
 
 An AI-powered web application that analyzes audio files and predicts whether the audio is **Real or Fake** using Machine Learning.
 
-🌐 **Live Demo:** [Deepfake Audio Detection – Try the Application](https://deepfake-audio-detection-nc6s.onrender.com/about)
+## 🌐 Live Demo
+[Deepfake Audio Detection – Try the Application](https://deepfake-audio-detection-nc6s.onrender.com/about)
 
-💻 **GitHub Repository:** [Poojabalaganur363/deepfake-audio-detection](https://github.com/Poojabalaganur363/deepfake-audio-detection)
+## 💻 GitHub Repository
+[Poojabalaganur363/deepfake-audio-detection](https://github.com/Poojabalaganur363/deepfake-audio-detection)
 ---
 
 ## 📌 Project Overview
